@@ -1,10 +1,10 @@
-# Hi, I'm Gaurav 👋
+# Hi, I'm Gaurav
 
-🎓 Final year Computer Science and Engineerig student at MNNIT Allahabad | 💻 Fullstack Developer | 🤖 AI + Web Enthusiast
+Final year Computer Science and Engineerig student at MNNIT Allahabad
 
 ---
 
-## 🔧 Tech Stack
+## Tech Stack
 
 - **Languages:** JavaScript, Python, C++
 - **Frontend:** React.js, Vite, Tailwind CSS
@@ -14,7 +14,7 @@
 
 ---
 
-## 📌 Featured Projects
+## Featured Projects
 
 - [**LegacyTrunk**](https://github.com/70Gaurav61/The-Legacy-Trunk)
   A digital family archive preserving stories, heirlooms, and memories across generations.
@@ -30,7 +30,7 @@
 
 ---
 
-## 📫 Connect with Me
+## Connect with Me
 
 - [LinkedIn](https://www.linkedin.com/in/gaurav-mahor-630241289/)
 - [Email](gauravmahor7061@gmail.com)
