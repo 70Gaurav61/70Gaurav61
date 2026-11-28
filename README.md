@@ -19,6 +19,9 @@ Final year Computer Science and Engineerig student at MNNIT Allahabad
 - [**LegacyTrunk**](https://github.com/70Gaurav61/The-Legacy-Trunk)
   A digital family archive preserving stories, heirlooms, and memories across generations.
 
+- [**WanderwiseAI**](https://github.com/sachinyadav1131/Wanderwise-ai)
+  AI-driven travel planning platform.
+
 - [**MatchMyRide**](https://github.com/70Gaurav61/MatchMyRide)  
   Real-time **cab-sharing app** using **Socket.IO + Haversine distance** for intelligent ride matching.
 
